@@ -1,6 +1,6 @@
-# Bretema: Biblia
+# Brétema: Biblia
 
-Neste repositorio se atopa a biblia de arte de Bretema, o proxecto central da asignatura de Deseño gráfico 2D e 3D no curso de especialización de videoxogos.
+Neste repositorio se atopa a biblia de arte de Brétema, o proxecto central da asignatura de Deseño gráfico 2D e 3D no curso de especialización de videoxogos.
 
 Neste README poderas ver o indice.
 
